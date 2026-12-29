@@ -2,7 +2,7 @@
   "name": "vscode-psl",
   "displayName": "vscode-psl",
   "description": "Profile Scripting Language support",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "preview": false,
   "publisher": "ing-bank",
   "type": "module",
@@ -886,24 +886,24 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
-    "@stylistic/eslint-plugin": "^5.7.1",
+    "@stylistic/eslint-plugin": "^6.1.2",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^24.5.2",
     "@types/vscode": "^1.104.0",
-    "@vscode/vsce": "^3.9.2",
-    "esbuild": "^0.25.10",
-    "rimraf": "^6.0.1",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.28.2",
+    "rimraf": "^6.1.7",
     "typescript": "^5.9.2",
-    "typescript-eslint": "^8.53.1"
+    "typescript-eslint": "^8.79.0"
   },
   "dependencies": {
     "@profile-psl/profile-connector": "^0.1.1",
     "@profile-psl/psl-linter": "^2.1.0",
     "@profile-psl/psl-parser": "^0.1.0",
-    "fs-extra": "^11.3.2",
+    "fs-extra": "^11.4.1",
     "jsonc-parser": "^3.3.1",
-    "minimatch": "^10.0.3",
+    "minimatch": "^11.0.30",
     "request-light": "^0.8.0",
-    "vscode-json-languageservice": "^5.6.1"
+    "vscode-json-languageservice": "^5.7.2"
   }
 }

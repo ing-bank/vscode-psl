@@ -7,7 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [v2.0.1]
+## [v2.0.2] - 2026-12-29
+
+### Changed
+
+* Updated dependencies (`@stylistic/eslint-plugin`, `@vscode/vsce`, `esbuild`,
+  `fs-extra`, `minimatch`, `rimraf`, `typescript-eslint`,
+  `vscode-json-languageservice`) and fixed vulnerabilities with `npm audit fix`.
+* Updated GitHub Actions `actions/setup-node` to v7 and the Node.js version
+  used in the workflows to 26.
+
+## [v2.0.1] - 2026-08-11
+
+### Changed
 
 * Removed serial from profile elements in activate.ts to remove duplicate
   refresh and and send to host menus in serial files.
