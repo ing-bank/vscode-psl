@@ -115,6 +115,26 @@ Do this in each project where you ran the setup.
 
 ## Troubleshooting
 
+### npm link permission denied (EACCES)
+
+If you encounter `Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules/@profile-psl'`:
+
+npm is trying to create a symlink in the global npm directory but you don't have write permissions. Fix this by configuring npm to use a directory you own:
+
+```bash
+mkdir -p ~/.npm-global/bin ~/.npm-global/lib/node_modules
+npm config set prefix '~/.npm-global'
+```
+
+This is all you need for `npm link` to work. Optionally, add this to your shell profile for access to global CLI tools:
+
+```bash
+# Add to ~/.zshrc or ~/.bash_profile (optional)
+export PATH=~/.npm-global/bin:$PATH
+```
+
+The PATH export is only needed if you want to run global npm packages from the command line. For local development with `npm run` scripts, the prefix configuration alone is sufficient.
+
 ### "Cannot find module" errors after changes
 
 - Ensure you ran `npm run build` in the dependency repo (not just editing the source)
