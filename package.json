@@ -878,7 +878,8 @@
     "watch:build": "npm run bundle -- --watch",
     "watch": "npm run watch:check-types & npm run watch:build",
     "test": "echo \"Not implemented :-(\"",
-    "vsix": "npm run clean && npm run build && npx vsce package"
+    "vsix": "npm run clean && npm run build && npx vsce package",
+    "local-dev-setup": "npm link --no-save --package-lock=false ../psl-parser/dist ../psl-linter/dist ../profile-connector/dist && npm run compile"
   },
   "repository": {
     "type": "git",
